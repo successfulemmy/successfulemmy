@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋, I'm Emmanuel Oyakhire
 
-<!--
-**successfulemmy/successfulemmy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student | 💻 Website Developer | 🎨 Graphic Designer
 
-Here are some ideas to get you started:
+## About Me
+I'm passionate about creating visually appealing designs and building functional websites. I enjoy learning new technologies, collaborating on projects, and contributing to innovative solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- HTML, CSS, JavaScript
+- Website Development
+- Graphic Design
+- UI/UX Design
+- Git & GitHub
+
+## Currently
+🌱 Learning and improving my development skills
+
+🤝 Open to collaborations and networking opportunities
+
+## Connect With Me
+- Email: oyasemmanuel38@gmail.com
+- Phone: 07057273517
+## Fun Fact
+I love combining creativity and technology to bring ideas to life.
